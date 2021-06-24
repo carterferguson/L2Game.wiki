@@ -12,8 +12,9 @@ how do you lose?
 the enemies drain your hp to 0
 
 what funcs and vars will I use?
-
-
+losts of vars surrounding weapon characteristics with if statements to increase the effectiveness for a cost of "score", this will be a if( asd && asfga && score >= N){
+score - n
+damage = 9
 what are the controls?
 mouse for aiming and left MB to shoot
  
