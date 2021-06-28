@@ -6,7 +6,7 @@ shooter, standing still in a field with enemies coming from multiple directions 
 after a wave there will be an option to upgrade your weapons damage, ROF and accuracy.
 
 how to you win?
-you don't, its a continuous series of waves. you have a score counter based off how many enemies you've killed
+you don't, its a continuous series of waves. you have a score counter based off how many enemies you've killed but it will decrease when you purchase an upgrade. the objective is to have the highest score possible, upgrades make it easier to get score but they also cost score 
 
 how do you lose? 
 the enemies drain your hp to 0
@@ -16,9 +16,10 @@ losts of vars surrounding weapon characteristics with if statements to increase 
 score - n
 damage = 9
 what are the controls?
-mouse for aiming and left MB to shoot
+mouse for aiming and left MB to shoot with maybe a "sight" overlay when upgrading the accuracy.
  
-
+What user input will i have?
+at the start the player will be asked to put in a user name and difficulty. these will have statements to avoid and cancel or null infomation and keep asking until an appropriate answer has been inputted.
 
 
 
