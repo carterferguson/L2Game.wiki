@@ -19,7 +19,7 @@ what are the controls?
 mouse for aiming and LMB to shoot with possibly a "sight" overlay when upgrading the accuracy this will activate with RMB.
  
 What user input will I have?
-at the start the player will be asked to put in a user name and difficulty. these will have statements to avoid and cancel or null infomation and keep asking until an appropriate answer has been inputted.
+at the start the player will be asked to put in a user name and difficulty. these will have statements to avoid and cancel or null information and keep asking until an appropriate answer has been inputted.
 
 
 
