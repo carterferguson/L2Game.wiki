@@ -12,13 +12,13 @@ how do you lose?
 the enemies drain your hp to 0
 
 what funcs and vars will I use?
-losts of vars surrounding weapon characteristics with if statements to increase the effectiveness for a cost of "score", this will be a if( asd && asfga && score >= N){
+lots of vars surrounding weapon characteristics with if statements to increase the effectiveness for a cost of "score", this will be a if( asd && asfga && score >= N){
 score - n
 damage = 9
 what are the controls?
-mouse for aiming and left MB to shoot with maybe a "sight" overlay when upgrading the accuracy.
+mouse for aiming and LMB to shoot with possibly a "sight" overlay when upgrading the accuracy this will activate with RMB.
  
-What user input will i have?
+What user input will I have?
 at the start the player will be asked to put in a user name and difficulty. these will have statements to avoid and cancel or null infomation and keep asking until an appropriate answer has been inputted.
 
 
