@@ -1,0 +1,1 @@
+The Enemy sprites draw boxes are 32px wide and 57px tall and have been arranged into multiple columns and rows.
