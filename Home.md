@@ -2,7 +2,7 @@ Welcome to the L2Game wiki!
 
 
 what is the game?
-shooter, standing still in a field with enemies coming from multiple directions (left, right and from a "helicopter").
+shooter, standing still in a field with enemies coming from multiple directions (left and right).
 after a wave there will be an option to upgrade your weapons damage, ROF and accuracy.
 
 how to you win?
