@@ -28,7 +28,7 @@ What sprites are involved?
  -ships 
  
 How does each sprite behave?  
-- basic no animation
+- player sprite will have a firing animation.
  
 
 What variables/ constants will you need?  
