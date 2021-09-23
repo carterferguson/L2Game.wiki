@@ -3,10 +3,9 @@ Welcome to the L2Game wiki!
 my game will be an updated version of my L1 space invaders style game 
 major changes will include but not be limited to the following;
 having an array for the projectiles 
-a new "power" up shot function 
-wave spawns 
+a new "power" up shot function with limited ammo but kills everything on screen once it his something 
 updated end screen 
-
+fixed sounds. 
 
 below is the game description from previous version
 
